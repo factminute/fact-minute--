@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Videos &amp; Reels — දැනුම මිනිත්තුව - Fact Minute</title>
+  <meta name="description" content="Watch all Fact Minute 60-second fact videos and Facebook Reels, save favorites, and leave your reviews." />
+  <link rel="icon" type="image/jpeg" href="assets/images/fb-profile.jpg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['Outfit', 'sans-serif'],
+            sans: ['Plus Jakarta Sans', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body class="fm-grid-bg text-slate-100 antialiased">
+  <div id="fm-header"></div>
+
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-10 sm:pt-14">
+    <!-- Page Header -->
+    <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 pb-8 border-b border-white/10">
+      <div>
+        <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-500/15 border border-amber-500/30 text-amber-300 text-xs font-semibold mb-3">
+          1-Minute Video Archive
+        </span>
+        <h1 class="font-display font-extrabold text-3xl sm:text-4xl text-white">Watch Fact Minute Videos</h1>
+        <p class="mt-2 text-sm sm:text-base text-slate-400 max-w-2xl">
+          Click any episode below to watch the interactive reel or Facebook video, read the key minute takeaways, and drop your review.
+        </p>
+      </div>
+      <a href="about.html#creator-studio" class="self-start md:self-auto px-4 py-2.5 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 text-xs sm:text-sm font-semibold text-amber-300 transition">
+        + Add FB Video Link
+      </a>
+    </div>
+
+    <!-- Filter & Search Controls -->
+    <div class="mt-7 flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+      <div id="videos-categories" class="flex flex-wrap items-center gap-2"></div>
+
+      <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
+        <div class="relative">
+          <input id="videos-search" type="search" placeholder="Search fact videos..." class="w-full sm:w-64 pl-9 pr-4 py-2.5 rounded-xl bg-white/5 border border-white/10 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-amber-400" />
+          <svg class="w-4 h-4 text-slate-500 absolute left-3 top-3" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35M17 11a6 6 0 11-12 0 6 6 0 0112 0z"/></svg>
+        </div>
+
+        <select id="videos-sort" class="px-3.5 py-2.5 rounded-xl bg-slate-900 border border-white/10 text-sm text-slate-200 focus:outline-none focus:border-amber-400">
+          <option value="latest">Sort: Latest</option>
+          <option value="likes">Sort: Most Liked</option>
+        </select>
+      </div>
+    </div>
+
+    <p id="videos-count" class="mt-5 text-xs text-slate-400 font-medium"></p>
+
+    <!-- Videos Grid -->
+    <div id="videos-grid" class="mt-4 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+  </main>
+
+  <div id="fm-footer"></div>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      FactMinuteUI.initVideosPage();
+    });
+  </script>
+</body>
+</html>

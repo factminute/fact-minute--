@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="120" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#151C2C"/>
+      <stop offset="100%" stop-color="#07090F"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="20" y1="20" x2="100" y2="100" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FDE68A"/>
+      <stop offset="50%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+    <linearGradient id="cyanGrad" x1="30" y1="90" x2="90" y2="30" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+  </defs>
+  <rect width="120" height="120" rx="28" fill="url(#bgGrad)" stroke="rgba(245,158,11,0.35)" stroke-width="2.5"/>
+  <circle cx="60" cy="60" r="38" stroke="url(#goldGrad)" stroke-width="5" stroke-dasharray="195 45" stroke-linecap="round" transform="rotate(-35 60 60)"/>
+  <circle cx="60" cy="60" r="29" stroke="rgba(34,211,238,0.28)" stroke-width="1.5" stroke-dasharray="6 6"/>
+  <path d="M64 28L46 62H61L56 92L75 56H60L64 28Z" fill="url(#goldGrad)"/>
+  <circle cx="91" cy="36" r="4" fill="url(#cyanGrad)"/>
+</svg>

@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" fill="none">
+  <defs>
+    <linearGradient id="oceanBg" x1="640" y1="0" x2="640" y2="720" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#031224"/>
+      <stop offset="55%" stop-color="#040B1A"/>
+      <stop offset="100%" stop-color="#02050D"/>
+    </linearGradient>
+    <radialGradient id="jellyGlow" cx="0.5" cy="0.45" r="0.42">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#0EA5E9" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#02050D" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="amberOrb" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="domeGrad" x1="640" y1="160" x2="640" y2="390" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#A5F3FC" stop-opacity="0.95"/>
+      <stop offset="50%" stop-color="#06B6D4" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#1E3A8A" stop-opacity="0.35"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="12" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="1280" height="720" fill="url(#oceanBg)"/>
+  <!-- Light Rays from Abyssal Surface -->
+  <polygon points="480,0 590,0 740,720 420,720" fill="#0EA5E9" fill-opacity="0.04"/>
+  <polygon points="680,0 770,0 980,720 690,720" fill="#22D3EE" fill-opacity="0.03"/>
+  <circle cx="640" cy="310" r="340" fill="url(#jellyGlow)"/>
+  <circle cx="320" cy="520" r="140" fill="url(#amberOrb)"/>
+  <!-- Bioluminescent Jellyfish -->
+  <g filter="url(#glow)">
+    <path d="M470 330C470 215 546 150 640 150C734 150 810 215 810 330C765 348 705 335 640 345C575 335 515 348 470 330Z" fill="url(#domeGrad)" stroke="#67E8F9" stroke-width="2.5"/>
+    <ellipse cx="640" cy="240" rx="95" ry="48" fill="#CFFAFE" fill-opacity="0.22"/>
+    <path d="M510 332C505 430 535 510 495 620" stroke="#22D3EE" stroke-width="3" stroke-linecap="round" opacity="0.8"/>
+    <path d="M555 340C565 445 520 535 565 655" stroke="#67E8F9" stroke-width="2.5" stroke-linecap="round" opacity="0.85"/>
+    <path d="M605 344C590 460 635 550 605 680" stroke="#A5F3FC" stroke-width="3.5" stroke-linecap="round" opacity="0.9"/>
+    <path d="M645 345C665 450 630 560 655 690" stroke="#22D3EE" stroke-width="4" stroke-linecap="round" opacity="0.95"/>
+    <path d="M690 343C715 440 675 545 715 660" stroke="#67E8F9" stroke-width="2.5" stroke-linecap="round" opacity="0.85"/>
+    <path d="M745 337C750 430 785 520 750 630" stroke="#38BDF8" stroke-width="2.5" stroke-linecap="round" opacity="0.75"/>
+    <path d="M780 332C805 410 780 485 815 570" stroke="#0EA5E9" stroke-width="2" stroke-linecap="round" opacity="0.6"/>
+  </g>
+  <!-- Floating Bioluminescent Spores -->
+  <g fill="#67E8F9">
+    <circle cx="240" cy="210" r="4" opacity="0.7"/>
+    <circle cx="310" cy="430" r="6" opacity="0.5"/>
+    <circle cx="980" cy="250" r="5" opacity="0.8"/>
+    <circle cx="1050" cy="460" r="7" opacity="0.5"/>
+    <circle cx="880" cy="590" r="4" opacity="0.7"/>
+    <circle cx="420" cy="140" r="3" opacity="0.6"/>
+    <circle cx="180" cy="560" r="5" opacity="0.6"/>
+  </g>
+  <g fill="#FBBF24">
+    <circle cx="350" cy="520" r="4" opacity="0.85"/>
+    <circle cx="920" cy="390" r="3.5" opacity="0.75"/>
+    <circle cx="760" cy="180" r="3" opacity="0.7"/>
+  </g>
+</svg>
